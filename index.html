@@ -88,7 +88,7 @@ nav.main a:hover{color:var(--ink)} nav.main a:hover::after{transform:scaleX(1)}
 .tmp{position:absolute;left:10px;bottom:10px;z-index:3;font:500 .72rem var(--fb);color:#fff;background:rgba(0,0,0,.62);padding:3px 9px;border-radius:6px;pointer-events:none}
 
 /* ---------- Premier écran ---------- */
-.hero{min-height:calc(100svh - 112px);display:flex;flex-direction:column;overflow:hidden}
+.hero{min-height:calc(100svh - 69px);display:flex;flex-direction:column;overflow:hidden}
 .hero-media{position:absolute;inset:0;z-index:0}
 .hero-media .tmp{left:auto;bottom:auto;right:12px;top:12px}
 .hseq{position:absolute;inset:0;background:#0d0b08;overflow:hidden;animation:ouvre 1.6s cubic-bezier(.2,.8,.2,1) both}
@@ -272,13 +272,23 @@ section>.wrap{position:relative;z-index:1}
 @media (max-width:980px){.vert{width:46vw;opacity:.24;height:560px}.vert.v-g,.vert.petit{display:none}}
 @media (prefers-reduced-motion:reduce){.vert img{animation:none}}
 
+/* ---------- Nous : mini-présentation sous le premier écran ---------- */
+.nous{padding:clamp(54px,9vh,104px) 0 clamp(20px,4vh,48px)}
+.nous .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,80px);align-items:center}
+.nous h2{margin:0}
+.nous p{color:#d9cfbc;font-size:1.08rem;line-height:1.65;margin:0 0 14px;max-width:46ch}
+.nous .lien{display:inline-flex;align-items:center;gap:8px;margin-top:8px;color:var(--acc);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(156,193,99,.4);padding-bottom:3px;transition:gap .25s,border-color .25s}
+.nous .lien:hover{gap:13px;border-color:var(--acc)}
+.nous .lien svg{width:17px;height:17px}
+@media (max-width:760px){.nous .wrap{grid-template-columns:1fr;gap:16px}.nous{padding-top:44px}.nous p{font-size:1rem}}
+
 /* ---------- Logo (mot-symbole provisoire) en grand dans le premier écran, phrase en dessous ---------- */
 .hlogo{display:flex;flex-direction:column;align-items:center;line-height:1;text-shadow:0 2px 34px rgba(0,0,0,.6);opacity:0;animation:fade 1s .1s forwards}
-.hlogo b{font:400 clamp(2rem,min(6vw,7.6vh),5.2rem) "Michroma",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.hlogo b{font:400 clamp(2rem,min(6.4vw,9vh),5.6rem) "Michroma",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
 .hlogo b i{font-style:normal;color:var(--acc)}
 .hlogo span{font:400 clamp(.6rem,min(1.25vw,1.9vh),1.05rem) "Michroma",sans-serif;letter-spacing:.62em;margin-right:-.62em;text-transform:uppercase;color:#e6ddcb;margin-top:clamp(8px,1.6vh,16px)}
-.hero h1.hsous{font-size:clamp(1.25rem,min(2.4vw,3.5vh),2.05rem);line-height:1.25;margin-top:clamp(12px,2.2vh,26px);max-width:22em;opacity:0;animation:fade .9s .3s forwards}
-@media (max-width:760px){.hlogo b{font-size:clamp(1.4rem,8vw,2.3rem)}.hlogo span{font-size:.56rem}.hero h1.hsous{font-size:clamp(1.15rem,5.2vw,1.5rem);margin-top:14px}}
+.hero h1.hsous{font-size:clamp(1.3rem,min(2.6vw,4vh),2.3rem);line-height:1.25;margin:clamp(14px,2.6vh,30px) auto clamp(20px,3.6vh,40px);max-width:22em;opacity:0;animation:fade .9s .3s forwards}
+@media (max-width:760px){.hlogo b{font-size:clamp(1.4rem,8vw,2.3rem)}.hlogo span{font-size:.56rem}.hero h1.hsous{font-size:clamp(1.2rem,5.6vw,1.6rem);margin:16px auto 22px}}
 
 /* ---------- Branches d'eucalyptus (vraies photos détourées) : descendent dans les marges avec le défilement, DERRIÈRE le contenu.
    Peinte une seule fois; ensuite seules deux translations opposées changent (aucune repeinte). ---------- */
@@ -470,7 +480,7 @@ footer .todo{max-width:46ch}
  nav.main{inset:96px 0 auto 0}
  .demo .wrap{font-size:.74rem;padding-top:5px;padding-bottom:5px}
  .demo .lg{display:none}
- .hero,html[data-d="b"] .hero{min-height:calc(100svh - 98px);height:auto}
+ .hero,html[data-d="b"] .hero{min-height:calc(100svh - 68px);height:auto}
  .hero-txt,html[data-d="b"] .hero-txt{padding-top:20px;padding-bottom:16px}
  .l2{display:none}.hero-media .tmp{top:5px;right:8px;font-size:.64rem;padding:2px 7px}.hero-txt,html[data-d="b"] .hero-txt{padding-top:34px}.kick{margin-bottom:10px;font-size:.92rem}
  h1{font-size:clamp(1.85rem,9vw,2.6rem)} html[data-d="c"] h1{font-size:clamp(1.42rem,6.9vw,2rem)}
@@ -509,10 +519,6 @@ footer .todo{max-width:46ch}
 </head>
 <body>
 
-<div class="demo"><div class="wrap">
-  <span><b>Aperçu privé.</b> Visuels temporaires<span class="lg"> en attendant le logo et les photos de projets d'Eucalyptus</span>.</span>
-</div></div>
-
 <header class="top"><div class="wrap">
   <a class="mark" href="#haut" aria-label="Eucalyptus Ébénisterie, accueil"><b>Eucal<i>y</i>ptus</b><span>Ébénisterie</span></a>
   <nav class="main" id="nav" aria-label="Navigation principale">
@@ -538,7 +544,6 @@ footer .todo{max-width:46ch}
     <p class="kick">Atelier familial d'ébénisterie à Saint-Hyacinthe</p>
     <div class="hlogo" role="img" aria-label="Eucalyptus Ébénisterie"><b>Eucal<i>y</i>ptus</b><span>Ébénisterie</span></div>
     <h1 class="hsous">Votre cuisine sur mesure, <em>faite ici par un frère et une sœur.</em></h1>
-    <p class="lead">Nous, c'est Sébastien et Élisabeth Labbé. Nous concevons et fabriquons vos armoires dans notre atelier du boulevard Casavant Est. <span class="l2">Les cuisines d'abord, puis les garde-manger, les escaliers, les bibliothèques et les meubles, pour la maison comme pour le commerce.</span></p>
     <div class="cta">
       <a class="btn" href="#soumission">Demander une soumission <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="btn ghost" href="#realisations">Voir les réalisations</a>
@@ -555,6 +560,16 @@ footer .todo{max-width:46ch}
 </section>
 
 <!-- ================= CUISINES ================= -->
+<!-- ================= NOUS (mini-présentation sortie du premier écran) ================= -->
+<section class="nous" id="nous"><div class="wrap">
+  <h2 class="rv">Nous, c'est <em>Sébastien et Élisabeth Labbé.</em></h2>
+  <div class="rv">
+    <p>Nous concevons et fabriquons vos armoires dans notre atelier du boulevard Casavant Est.</p>
+    <p>Les cuisines d'abord, puis les garde-manger, les escaliers, les bibliothèques et les meubles, pour la maison comme pour le commerce.</p>
+    <a class="lien" href="#atelier">Découvrir l'atelier <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</div></section>
+
 <section class="cuis" id="cuisines">
   <div class="glow" style="top:-10%;right:-20%"></div>
   <div class="wrap">
