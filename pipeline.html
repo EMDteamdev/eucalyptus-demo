@@ -9,18 +9,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Marcellus&family=Michroma&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="dash.css?v=3">
+<link rel="stylesheet" href="dash.css?v=4">
 </head>
 <body data-vue="pipeline">
 
-<div class="top"><div class="wrap">
+<aside class="side">
   <a class="mark" href="index.html" aria-label="Eucalyptus Ébénisterie, retour au site"><b>Eucal<i>y</i>ptus</b><span>Ébénisterie</span></a>
-  <span class="demo">Démo</span>
-  <nav class="nav" aria-label="Pages de l'espace atelier"><a href="demandes.html">Demandes<span class="lg"> du site</span></a><a href="pipeline.html" aria-current="page">Pipeline</a></nav>
-  <span class="sp"></span>
-  <a class="lk" href="index.html#soumission"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Tester une demande sur le site</span></a>
-  <a class="lk" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Voir le site</span></a>
-</div></div>
+  <span class="demo">Espace atelier · démo</span>
+  <nav class="snav" aria-label="Pages de l'espace atelier">
+    <a href="demandes.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l2.500-7h11L20 13v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M4 13h4.500l1 2h5l1-2H20"/></svg><span>Demandes<em> du site</em></span><i id="nb" hidden></i></a>
+    <a href="pipeline.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.500" y="4" width="4.500" height="16" rx="1.200"/><rect x="9.750" y="4" width="4.500" height="11" rx="1.200"/><rect x="16" y="4" width="4.500" height="7" rx="1.200"/></svg><span>Pipeline</span></a>
+  </nav>
+  <div class="sbas">
+    <a href="index.html#soumission"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Tester une demande</span></a>
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Voir le site</span></a>
+  </div>
+</aside>
 
 <main class="wrap">
   <div class="head">
@@ -68,6 +72,6 @@
 </aside>
 <div class="toast" id="toast" role="status"><span></span><button type="button" hidden>Annuler</button></div>
 
-<script src="dash.js?v=2"></script>
+<script src="dash.js?v=3"></script>
 </body>
 </html>

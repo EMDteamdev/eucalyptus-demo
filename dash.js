@@ -56,7 +56,7 @@ function rendre(){
   const K=$('#kpis'); K.innerHTML='';
   [['nouvelle','à rappeler','Nouvelles demandes'],['appele','en discussion','Clients appelés'],['soumis','en attente','Soumissions envoyées'],['gagne','confirmés','Projets gagnés']].forEach(([k,s,t],i)=>{
     const d=el('div','kpi'+(i===0&&n(k)?' vif':'')); d.append(el('b','',String(n(k)))); const sp=el('span'); sp.append(el('strong','',t)); sp.append(s); d.append(sp); K.append(d) });
-  const nn=n('nouvelle'); $('#resume').textContent=nn?(nn===1?'1 personne attend votre appel.':nn+' personnes attendent votre appel.'):'Personne n\'attend d\'appel en ce moment.';
+  const nn=n('nouvelle'); const nb=$('#nb'); if(nb){ nb.textContent=String(nn); nb.hidden=!nn } $('#resume').textContent=nn?(nn===1?'1 personne attend votre appel.':nn+' personnes attendent votre appel.'):'Personne n\'attend d\'appel en ce moment.';
   if(VUE==='liste'){ rendreListe(vis); } else {
   // colonnes
   const cols=ETAPES.filter(e=>e.k!=='perdu'||perdu), B=$('#board'), T=$('#tabs'); B.innerHTML=''; T.innerHTML='';
