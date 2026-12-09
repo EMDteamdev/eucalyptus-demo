@@ -801,16 +801,17 @@ footer .todo{max-width:46ch}
             <p class="err" data-err="2" role="alert"></p>
           </div>
           <div class="step" data-step="3">
-            <h3>Où peut-on vous joindre?</h3><p>Vos coordonnées servent seulement à répondre à votre demande.</p>
+            <h3>À quel numéro on vous rappelle?</h3><p>L'un de nous deux vous appelle pour parler de votre projet. Vos coordonnées servent seulement à ça.</p>
             <div class="fields">
               <label class="fl"><input name="nom" autocomplete="name" placeholder=" " required><span>Nom</span><svg class="vu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></label>
               <label class="fl"><input name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder=" " required><span>Téléphone</span><svg class="vu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></label>
               <label class="fl"><input name="courriel" type="email" autocomplete="email" inputmode="email" placeholder=" "><span>Courriel (facultatif)</span><svg class="vu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></label>
               <label class="fl"><input name="ville" autocomplete="address-level2" placeholder=" "><span>Ville (facultatif)</span><svg class="vu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></label>
-              <div class="grp full" style="grid-column:1/-1;margin:4px 0 0"><span>Comment préférez-vous qu'on vous joigne?</span><div class="pills" data-k="joindre">
-                <button type="button" class="pill" data-v="Appel" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Appel</button>
-                <button type="button" class="pill" data-v="Texto" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.800 7L4 20l1.100-4.600A8 8 0 1 1 21 12z"/></svg>Texto</button>
-                <button type="button" class="pill" data-v="Courriel" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Courriel</button>
+              <div class="grp full" style="grid-column:1/-1;margin:4px 0 0"><span>Quand voulez-vous qu'on vous appelle?</span><div class="pills" data-k="joindre">
+                <button type="button" class="pill" data-v="Le matin" aria-pressed="false">Le matin</button>
+                <button type="button" class="pill" data-v="Sur l'heure du midi" aria-pressed="false">Sur l'heure du midi</button>
+                <button type="button" class="pill" data-v="En après-midi" aria-pressed="false">En après-midi</button>
+                <button type="button" class="pill" data-v="N'importe quand" aria-pressed="false">N'importe quand</button>
               </div></div>
               <label class="fl full"><textarea name="msg" placeholder=" "></textarea><span>Votre projet en quelques mots (facultatif)</span></label>
             </div>
@@ -821,7 +822,7 @@ footer .todo{max-width:46ch}
               <svg class="coche" viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="41"/><path d="M28 47l12 12 24-26"/></svg>
               <h3>Merci, <span id="prenom"></span>votre demande est prête.</h3>
               <ul class="ticket" id="ticket"></ul>
-              <p>Aperçu privé : le formulaire n'est pas encore relié à la boîte d'Eucalyptus, alors rien n'a été envoyé. Une fois branché, Sébastien ou Élisabeth recevra exactement cette fiche.</p>
+              <p>Démonstration : rien n'a été envoyé. La demande vient d'arriver dans le <a href="demandes.html" style="color:var(--acc)">tableau de bord de l'atelier</a>, là où Sébastien et Élisabeth la verront.</p>
               <div class="suite"><a class="btn sm" href="#realisations">Revoir les réalisations</a><button type="button" class="btn ghost sm" id="refaire">Faire une autre demande</button></div>
             </div>
           </div>
@@ -1019,7 +1020,7 @@ function show(n,back){const rev=back||n<step; step=n; maxStep=n===4?4:Math.max(m
 function err(n,t){$('[data-err="'+n+'"]').textContent=t}
 $$('#projets .ch').forEach(b=>b.addEventListener('click',()=>{setProjet(b.dataset.v);setTimeout(()=>{if(step===1)show(2)},420)}));
 $$('[data-k]').forEach(g=>$$('[data-v]',g).forEach(b=>b.addEventListener('click',()=>{
-  const k=g.dataset.k, facult=(k==='essence'||k==='joindre'); setK(k,(facult&&b.getAttribute('aria-pressed')==='true')?'':b.dataset.v); $$('.err').forEach(e=>e.textContent='')})));
+  const k=g.dataset.k, facult=(k==='essence'); setK(k,(facult&&b.getAttribute('aria-pressed')==='true')?'':b.dataset.v); $$('.err').forEach(e=>e.textContent='')})));
 $$('#pas button').forEach(b=>b.addEventListener('click',()=>{const n=+b.dataset.to; if(step!==4&&n<step)show(n,true)}));
 /* champs : format du téléphone, coches de validation, Entrée = suite */
 const okMail=v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v);
@@ -1034,11 +1035,13 @@ function envoyer(){
   if(!nom){form.nom.focus();return err(3,'Indiquez votre nom.')}
   if(tel.length<10){form.tel.focus();return err(3,'Indiquez un numéro de téléphone à 10 chiffres.')}
   if(mbad){form.courriel.focus();return err(3,'Vérifiez votre adresse courriel.')}
-  if(st.joindre==='Courriel'&&!mail){form.courriel.focus();return err(3,'Ajoutez votre courriel pour qu\'on vous écrive.')}
+  if(!st.joindre) return err(3,'Dites-nous quand vous appeler.');
   $('#prenom').textContent=nom.split(/\s+/)[0]+', ';
-  const L=[['Projet',st.projet],['Secteur',st.secteur],['Type',st.type],['Échéancier',st.quand],['Essence',st.essence],['Téléphone',form.tel.value],['À joindre par',st.joindre]].filter(x=>x[1]);
+  const L=[['Projet',st.projet],['Secteur',st.secteur],['Type',st.type],['Échéancier',st.quand],['Essence',st.essence],['Téléphone',form.tel.value],['On vous appelle',st.joindre]].filter(x=>x[1]);
   const t=$('#ticket'); t.innerHTML=''; L.forEach((x,i)=>{const li=document.createElement('li'); li.style.animationDelay=(.9+i*.09)+'s';
     const a=document.createElement('span'), b=document.createElement('b'); a.textContent=x[0]; b.textContent=x[1]; li.append(a,b); t.appendChild(li)});
+  /* DÉMO : la demande est gardée dans ce navigateur et apparaît dans demandes.html (tableau de bord de démonstration). */
+  try{ const K='euc_demandes', D=JSON.parse(localStorage.getItem(K)||'[]'); D.push({id:'d'+Date.now().toString(36),cree:Date.now(),statut:'nouvelle',exemple:false,notes:'',nom:nom,tel:form.tel.value.trim(),courriel:mail,ville:form.ville.value.trim(),msg:form.msg.value.trim(),projet:st.projet,secteur:st.secteur,type:st.type,quand:st.quand,essence:st.essence,rappel:st.joindre}); localStorage.setItem(K,JSON.stringify(D)) }catch(e){}
   show(4);
   /* DÉMO : aucun envoi. À brancher sur la vraie destination du client à la mise en ligne. */
 }
