@@ -272,6 +272,14 @@ section>.wrap{position:relative;z-index:1}
 @media (max-width:980px){.vert{width:46vw;opacity:.24;height:560px}.vert.v-g,.vert.petit{display:none}}
 @media (prefers-reduced-motion:reduce){.vert img{animation:none}}
 
+/* ---------- Logo (mot-symbole provisoire) en grand dans le premier écran, phrase en dessous ---------- */
+.hlogo{display:flex;flex-direction:column;align-items:center;line-height:1;text-shadow:0 2px 34px rgba(0,0,0,.6);opacity:0;animation:fade 1s .1s forwards}
+.hlogo b{font:400 clamp(2rem,min(6vw,7.6vh),5.2rem) "Michroma",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.hlogo b i{font-style:normal;color:var(--acc)}
+.hlogo span{font:400 clamp(.6rem,min(1.25vw,1.9vh),1.05rem) "Michroma",sans-serif;letter-spacing:.62em;margin-right:-.62em;text-transform:uppercase;color:#e6ddcb;margin-top:clamp(8px,1.6vh,16px)}
+.hero h1.hsous{font-size:clamp(1.25rem,min(2.4vw,3.5vh),2.05rem);line-height:1.25;margin-top:clamp(12px,2.2vh,26px);max-width:22em;opacity:0;animation:fade .9s .3s forwards}
+@media (max-width:760px){.hlogo b{font-size:clamp(1.4rem,8vw,2.3rem)}.hlogo span{font-size:.56rem}.hero h1.hsous{font-size:clamp(1.15rem,5.2vw,1.5rem);margin-top:14px}}
+
 /* ---------- Branches d'eucalyptus (vraies photos détourées) : descendent dans les marges avec le défilement, DERRIÈRE le contenu.
    Peinte une seule fois; ensuite seules deux translations opposées changent (aucune repeinte). ---------- */
 .tige{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;contain:layout paint style}
@@ -528,7 +536,8 @@ footer .todo{max-width:46ch}
   </div>
   <div class="hero-txt">
     <p class="kick">Atelier familial d'ébénisterie à Saint-Hyacinthe</p>
-    <h1><span class="ln"><span>Votre cuisine sur mesure,</span></span><span class="ln"><span><em>faite ici par un frère</em></span></span><span class="ln"><span><em>et une sœur.</em></span></span></h1>
+    <div class="hlogo" role="img" aria-label="Eucalyptus Ébénisterie"><b>Eucal<i>y</i>ptus</b><span>Ébénisterie</span></div>
+    <h1 class="hsous">Votre cuisine sur mesure, <em>faite ici par un frère et une sœur.</em></h1>
     <p class="lead">Nous, c'est Sébastien et Élisabeth Labbé. Nous concevons et fabriquons vos armoires dans notre atelier du boulevard Casavant Est. <span class="l2">Les cuisines d'abord, puis les garde-manger, les escaliers, les bibliothèques et les meubles, pour la maison comme pour le commerce.</span></p>
     <div class="cta">
       <a class="btn" href="#soumission">Demander une soumission <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
