@@ -210,3 +210,13 @@ body{padding-left:248px}
   .sbas{flex:1;margin:0;border:0;padding:0;flex-direction:row}
   .toast{bottom:calc(84px + env(safe-area-inset-bottom))}
 }
+
+/* ---------- Hors critères : refus poli (11 déc.) ---------- */
+.card .acts{flex-wrap:wrap}
+.mini.non{flex:1 0 100%;color:var(--mut);border-color:transparent;background:transparent;font-weight:500;padding:3px 10px;font-size:.8rem}
+.mini.non:hover{color:#e9b9a6;background:rgba(201,141,118,.12)}
+.refus{margin:0 0 22px}.refus[hidden]{display:none}
+.refus .msg{border:1px solid rgba(201,141,118,.35);background:rgba(201,141,118,.08);margin-bottom:8px;font-size:.93rem;line-height:1.55}
+.refus .demo{margin:0;color:var(--mut);font-size:.8rem;line-height:1.45}
+.toast{pointer-events:none}.toast.on{pointer-events:auto}
+@media (max-width:760px){.toast{bottom:calc(80px + env(safe-area-inset-bottom))}}

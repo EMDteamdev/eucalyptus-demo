@@ -5,12 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Cuisines et armoires sur mesure à Saint-Hyacinthe | Eucalyptus Ébénisterie</title>
-<meta name="description" content="Eucalyptus Ébénisterie, atelier familial de Saint-Hyacinthe : cuisines et armoires sur mesure, garde-manger, escaliers, bibliothèques et meubles, au résidentiel et au commercial. Demandez une soumission.">
+<meta name="description" content="Eucalyptus Ébénisterie, atelier d'ébénisterie artisanale de Saint-Hyacinthe : cuisines et armoires sur mesure, projets spéciaux, résidentiel haut de gamme, commercial et institutionnel. Demandez une soumission.">
 <meta name="theme-color" content="#14110d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Hanken+Grotesk:wght@400;500;600&family=Karla:wght@400;500;600&family=Marcellus&family=Michroma&family=Unbounded:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <style>
 /* ---------- Palette centralisée : vert mesuré sur le logo de la carte d'affaires (#50702F) ---------- */
 :root{--logo:#50702f;--r:14px;--max:1240px;--pad:clamp(20px,4.5vw,64px)}
@@ -435,6 +434,19 @@ blockquote cite{display:block;font:400 .9rem var(--fb);color:var(--mut);margin-t
 .ticket li:last-child{border:0}.ticket li span{color:var(--mut)}.ticket li b{text-align:right}
 .suite{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
 
+/* ---------- Volets détaillés, appel direct, contact sans carte (11 déc.) ---------- */
+.vol{display:flex;flex-direction:column;min-width:0}
+.vol .tile{width:100%}
+.vol-l{list-style:none;padding:0;margin:16px 0 0;border-top:1px solid var(--line)}
+.vol-l li{padding:14px 2px;border-bottom:1px solid var(--line);color:var(--mut);font-size:.95rem;line-height:1.5}
+.vol-l b{display:block;color:var(--ink);font-weight:600;font-size:1.03rem;margin-bottom:2px}
+.hors{margin:18px 0 0;font-size:.95rem;color:var(--mut);line-height:1.5}
+.hors a{color:var(--acc);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(156,193,99,.4);white-space:nowrap}
+.cont.simple{padding:clamp(56px,9vw,120px) 0;text-align:center}
+.cont.simple .lead{max-width:58ch;margin:16px auto 0}
+.cont.simple .gtel{display:inline-block;margin:26px 0 22px;font:var(--fw) clamp(2.3rem,7vw,4.6rem)/1 var(--fd);letter-spacing:var(--ls);color:var(--acc);text-decoration:none;font-variant-numeric:tabular-nums}
+.cont.simple .cta{justify-content:center}
+.cont.simple .zone{margin-top:24px;color:var(--mut);font-size:.9rem}
 /* ---------- Contact et carte ---------- */
 .cont{padding:clamp(56px,9vw,120px) 0 0}
 .cont .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(22px,4vw,56px);align-items:stretch}
@@ -541,19 +553,19 @@ footer .todo{max-width:46ch}
     <span class="tmp">Vidéos d'ambiance temporaires</span>
   </div>
   <div class="hero-txt">
-    <p class="kick">Atelier familial d'ébénisterie à Saint-Hyacinthe</p>
+    <p class="kick">Atelier d'ébénisterie artisanale à Saint-Hyacinthe</p>
     <div class="hlogo" role="img" aria-label="Eucalyptus Ébénisterie"><b>Eucal<i>y</i>ptus</b><span>Ébénisterie</span></div>
-    <h1 class="hsous">Votre cuisine sur mesure, <em>faite ici par un frère et une sœur.</em></h1>
+    <h1 class="hsous">Votre cuisine sur mesure, <em>pensée et fabriquée par un artisan.</em></h1>
     <div class="cta">
       <a class="btn" href="#soumission">Demander une soumission <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="btn ghost" href="#realisations">Voir les réalisations</a>
     </div>
-    <p class="rass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sans engagement. C'est l'un de nous deux qui vous rappelle.</p>
+    <p class="rass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sans engagement. C'est Sébastien qui vous rappelle.</p>
     <div class="hbars" id="hbars" aria-hidden="true"><i></i><i></i><i></i></div>
   </div>
   <dl class="stats">
     <div><dt><span data-n="2005" data-age>21</span><small>ans</small></dt><dd><b>de métier</b>Sébastien, diplômé de l'École du Meuble</dd></div>
-    <div><dt><span data-n="2015" data-age>11</span><small>ans</small></dt><dd><b>de cuisines sur mesure</b>Atelier familial fondé en 2015</dd></div>
+    <div><dt><span data-n="2007" data-age>19</span><small>ans</small></dt><dd><b>en affaires</b>Notre ébénisterie roule depuis 2007</dd></div>
     <div><dt><span data-n="100">100</span><small>%</small></dt><dd><b>sur mesure</b>Dessiné, fabriqué et installé par nous</dd></div>
     <div><dt>RBQ</dt><dd><b>Entrepreneur licencié</b>Licence 5706-8926-01</dd></div>
   </dl>
@@ -562,13 +574,49 @@ footer .todo{max-width:46ch}
 <!-- ================= CUISINES ================= -->
 <!-- ================= NOUS (mini-présentation sortie du premier écran) ================= -->
 <section class="nous" id="nous"><div class="wrap">
-  <h2 class="rv">Nous, c'est <em>Sébastien et Élisabeth Labbé.</em></h2>
+  <h2 class="rv">Derrière Eucalyptus, <em>il y a Sébastien Labbé.</em></h2>
   <div class="rv">
-    <p>Nous concevons et fabriquons vos armoires dans notre atelier du boulevard Casavant Est.</p>
-    <p>Les cuisines d'abord, puis les garde-manger, les escaliers, les bibliothèques et les meubles, pour la maison comme pour le commerce.</p>
+    <p>Ébéniste diplômé de l'École du Meuble, Sébastien dessine et fabrique vos armoires dans notre atelier de Saint-Hyacinthe.</p>
+    <p>Notre terrain de jeu : le sur-mesure et les projets qui sortent de l'ordinaire. Pas la cuisine standard qu'on voit partout.</p>
     <a class="lien" href="#atelier">Découvrir l'atelier <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </div></section>
+
+<!-- ================= SECTEURS (remontés et détaillés : demande de Sébastien, 11 déc.) ================= -->
+<section class="sect" id="secteurs">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="rv">Pour votre maison <em>ou pour votre commerce?</em></h2>
+      <p class="lead rv d1">Deux volets, deux façons de travailler. Choisissez le vôtre et préparez votre demande.</p>
+    </div>
+    <div class="tiles">
+      <article class="vol rv">
+        <button class="tile" type="button" data-go="" data-sect="Résidentiel">
+          <img src="img/k3.jpg" alt="Cuisine résidentielle aux armoires blanches" loading="lazy" width="960" height="720">
+          <span class="tx"><h3>Résidentiel haut de gamme</h3><p>Des cuisines et des pièces en bois véritable, dessinées pour votre maison et faites pour durer.</p><span class="more">Préparer un projet résidentiel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        </button>
+        <ul class="vol-l">
+          <li><b>Cuisines sur mesure</b>Chaque armoire est dessinée pour votre pièce, mur par mur.</li>
+          <li><b>Salles de bain, garde-manger, bibliothèques, escaliers</b>Le même soin que pour la cuisine, partout dans la maison.</li>
+          <li><b>Comptoirs en surface solide</b>Fabriqués et ajustés à l'atelier.</li>
+          <li><b>Bois exotiques et demandes spéciales</b>Ce qui ne se trouve dans aucun catalogue, c'est ce qu'on préfère.</li>
+        </ul>
+      </article>
+      <article class="vol rv d1">
+        <button class="tile" type="button" data-go="" data-sect="Commercial">
+          <img src="vid/bois.jpg" alt="" loading="lazy" width="1920" height="1080"><span class="tmp">Visuel temporaire</span>
+          <span class="tx"><h3>Commercial et institutionnel</h3><p>Du mobilier intégré et des pièces sur mesure pour les commerces, les bureaux et les écoles.</p><span class="more">Préparer un projet commercial <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        </button>
+        <ul class="vol-l">
+          <li><b>Mobilier intégré et comptoirs de service</b>Conçus pour votre local et pour l'usage que vous en faites.</li>
+          <li><b>Écoles et bâtiments institutionnels</b>Caissons, rangements et finition intérieure, avec la conformité que ces projets demandent.</li>
+          <li><b>Pièces sur mesure pour entreprises</b>Tablettes, cadres, présentoirs : en petite ou en moyenne série.</li>
+          <li><b>Des projets à notre taille</b>Nous prenons ceux que nous pouvons fabriquer et livrer nous-mêmes, dans les délais.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
 
 <section class="cuis" id="cuisines">
   <div class="glow" style="top:-10%;right:-20%"></div>
@@ -576,7 +624,7 @@ footer .todo{max-width:46ch}
     <div class="grid">
       <div>
         <h2 class="rv">La cuisine, <em>c'est notre spécialité.</em></h2>
-        <p class="lead rv d1">Depuis 2015, nous fabriquons des armoires de cuisine sur mesure. Les vôtres sont dessinées pour votre pièce, fabriquées dans notre atelier, puis installées chez vous par nous.</p>
+        <p class="lead rv d1">Nous fabriquons des armoires de cuisine sur mesure, en bois véritable. Les vôtres sont dessinées pour votre pièce, fabriquées dans notre atelier, puis installées chez vous par nous.</p>
         <ul class="checks rv d2">
           <li>Conception<span>Le plan de vos armoires, selon votre pièce</span></li>
           <li>Fabrication<span>Dans notre atelier de Saint-Hyacinthe</span></li>
@@ -592,7 +640,7 @@ footer .todo{max-width:46ch}
     </div>
     <div class="ess rv">
       <p>Les essences que nous travaillons</p>
-      <ul><li>Érable</li><li>Chêne</li><li>Cerisier</li><li>Merisier</li><li>Bambou</li></ul>
+      <ul><li>Érable</li><li>Chêne</li><li>Cerisier</li><li>Merisier</li><li>Bambou</li><li>Bois exotiques</li></ul>
     </div>
   </div>
 </section>
@@ -601,16 +649,18 @@ footer .todo{max-width:46ch}
 <section class="pq" id="pourquoi">
   <div class="wrap">
     <div class="head">
-      <h2 class="rv">Des armoires de série, <em>ou les vôtres?</em></h2>
-      <p class="lead rv d1">Une cuisine, ça se garde longtemps. Voici ce qui change quand elle est faite pour vous, par nous.</p>
+      <h2 class="rv">Une cuisine standard, <em>ou la vôtre?</em></h2>
+      <p class="lead rv d1">Des cuisines standards, il s'en vend partout. Voici ce qui change quand la vôtre est faite pour vous, par un artisan.</p>
     </div>
     <div class="cmp rv" role="table" aria-label="Armoires de série comparées aux armoires Eucalyptus">
       <div class="cmp-h" role="row"><span role="columnheader"></span><span role="columnheader">Armoires de série</span><span role="columnheader" class="nous">Chez Eucalyptus</span></div>
       <div class="cmp-r" role="row"><b role="rowheader">Les dimensions</b><span role="cell">Des modules standards et des panneaux pour combler les trous</span><span role="cell" class="nous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Dessinées pour votre pièce, mur par mur</span></div>
-      <div class="cmp-r" role="row"><b role="rowheader">À qui vous parlez</b><span role="cell">Un vendeur, puis une équipe que vous n'avez jamais vue</span><span role="cell" class="nous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sébastien ou Élisabeth, du premier appel à l'installation</span></div>
-      <div class="cmp-r" role="row"><b role="rowheader">Le bois</b><span role="cell">Ce qu'il y a au catalogue</span><span role="cell" class="nous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Érable, chêne, cerisier, merisier ou bambou, selon votre goût</span></div>
-      <div class="cmp-r" role="row"><b role="rowheader">La fabrication</b><span role="cell">En usine, on ne sait pas trop où</span><span role="cell" class="nous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Dans notre atelier de Saint-Hyacinthe, par un diplômé de l'École du Meuble</span></div>
-      <div class="cmp-r" role="row"><b role="rowheader">La confiance</b><span role="cell">Une marque parmi d'autres</span><span role="cell" class="nous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Une entreprise familiale avec licence RBQ, et nos deux noms dessus</span></div>
+      <div class="cmp-r" role="row"><b role="rowheader">À qui vous parlez</b><span role="cell">Un vendeur, puis une équipe que vous n'avez jamais vue</span><span role="cell" class="nous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sébastien, du premier appel à l'installation</span></div>
+      <div class="cmp-r" role="row"><b role="rowheader">Le bois</b><span role="cell">Ce qu'il y a au catalogue</span><span role="cell" class="nous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Érable, chêne, cerisier, merisier, bambou ou bois exotique, selon votre goût</span></div>
+      <div class="cmp-r" role="row"><b role="rowheader">La fabrication</b><span role="cell">En usine, souvent à l'autre bout du monde</span><span role="cell" class="nous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Dans notre atelier de Saint-Hyacinthe, par un diplômé de l'École du Meuble</span></div>
+      <div class="cmp-r" role="row"><b role="rowheader">La durée</b><span role="cell">De la mélamine qui s'abîme avec les années</span><span role="cell" class="nous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Du bois véritable, fait pour durer 50 ans et plus</span></div>
+      <div class="cmp-r" role="row"><b role="rowheader">Les demandes spéciales</b><span role="cell">Si ce n'est pas au catalogue, c'est non</span><span role="cell" class="nous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Surface solide, bois exotique, formes hors normes : on aime ça</span></div>
+      <div class="cmp-r" role="row"><b role="rowheader">La confiance</b><span role="cell">Une marque parmi d'autres</span><span role="cell" class="nous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Un artisan avec licence RBQ, qui signe chaque projet</span></div>
     </div>
     <p class="pq-cta rv"><button class="btn" type="button" data-go="Cuisine">Je veux les miennes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><a class="more" href="tel:+14505011332">ou appelez-nous au 450 501-1332</a></p>
   </div>
@@ -653,26 +703,6 @@ footer .todo{max-width:46ch}
   </div>
 </section>
 
-<!-- ================= SECTEURS ================= -->
-<section class="sect" id="secteurs">
-  <div class="wrap">
-    <div class="head">
-      <h2 class="rv">Pour votre maison <em>ou pour votre commerce?</em></h2>
-      <p class="lead rv d1">Nous réalisons des projets résidentiels et commerciaux à partir de notre atelier de Saint-Hyacinthe. Choisissez le vôtre.</p>
-    </div>
-    <div class="tiles">
-      <button class="tile rv" type="button" data-go="" data-sect="Résidentiel">
-        <img src="img/k3.jpg" alt="Cuisine résidentielle aux armoires blanches" loading="lazy" width="960" height="720">
-        <span class="tx"><h3>Résidentiel</h3><p>Cuisines, garde-manger, escaliers, bibliothèques et meubles pour votre maison.</p><span class="more">Préparer un projet résidentiel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
-      </button>
-      <button class="tile rv d1" type="button" data-go="" data-sect="Commercial">
-        <img src="vid/bois.jpg" alt="" loading="lazy" width="1920" height="1080"><span class="tmp">Visuel temporaire</span>
-        <span class="tx"><h3>Commercial</h3><p>Armoires de cuisine commerciales et finition intérieure pour votre local.</p><span class="more">Préparer un projet commercial <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
-      </button>
-    </div>
-  </div>
-</section>
-
 <!-- ================= RÉALISATIONS ================= -->
 <section class="real" id="realisations">
   <div class="wrap">
@@ -680,7 +710,7 @@ footer .todo{max-width:46ch}
       <h2 class="rv">Des cuisines <em>sorties de notre atelier.</em></h2>
       <button class="more rv d1" type="button" data-go="Cuisine">Je veux une cuisine comme celles-là <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
     </div>
-    <p class="note rv">Galerie temporaire : ces photos viennent de l'ancien site d'Eucalyptus (2019). Elles seront remplacées par les photos de projets fournies par Sébastien et Élisabeth.</p>
+    <p class="note rv">Galerie temporaire : ces photos viennent de l'ancien site d'Eucalyptus (2019). Elles seront remplacées par les photos des projets récents de Sébastien.</p>
     <div class="gal" id="gal">
       <button type="button" class="w rv" data-c="Cuisine blanche, grand îlot et luminaires suspendus"><img src="img/k1.jpg" alt="Cuisine blanche avec grand îlot et luminaires suspendus" loading="lazy" width="1280" height="853"><span>Cuisine blanche, grand îlot</span></button>
       <button type="button" class="t rv d1" data-c="Îlot en bois foncé, comptoir clair"><img src="img/k2.jpg" alt="Îlot de cuisine en bois foncé" loading="lazy" width="960" height="716"><span>Îlot en bois foncé</span></button>
@@ -712,8 +742,8 @@ footer .todo{max-width:46ch}
     <div class="head"><h2 class="rv">De votre idée à votre cuisine, <em>en quatre étapes.</em></h2></div>
     <ol class="etapes" id="etapes">
       <li class="rv"><i>1</i><h3>Vous nous décrivez votre projet</h3><p>Par le formulaire ou par téléphone. Deux minutes suffisent.</p></li>
-      <li class="rv d1"><i>2</i><h3>On dessine vos armoires</h3><p>Le plan est fait pour votre pièce, avec le bois, les portes et les poignées que vous choisissez.</p></li>
-      <li class="rv d2"><i>3</i><h3>On les fabrique</h3><p>Dans notre atelier du boulevard Casavant Est, à Saint-Hyacinthe.</p></li>
+      <li class="rv d1"><i>2</i><h3>On passe chez vous, puis on dessine</h3><p>On vient voir la pièce et prendre les mesures. Le plan est fait pour elle, avec le bois, les portes et les poignées que vous choisissez.</p></li>
+      <li class="rv d2"><i>3</i><h3>On les fabrique</h3><p>Dans notre atelier de Saint-Hyacinthe, sur nos propres machines.</p></li>
       <li class="rv d3"><i>4</i><h3>On les installe chez vous</h3><p>Ce sont les mêmes personnes qui fabriquent et qui installent.</p></li>
     </ol>
     <p class="pq-cta rv"><a class="btn" href="#soumission">Commencer par l'étape 1 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
@@ -729,12 +759,14 @@ footer .todo{max-width:46ch}
       <span class="tmp">Visuel temporaire, en attente des photos de l'atelier</span>
     </div>
     <div>
-      <h2 class="rv">Une entreprise familiale, <em>deux Labbé à l'atelier.</em></h2>
-      <p class="lead rv d1" style="margin-top:18px">Quand vous appelez chez Eucalyptus, c'est l'un de nous deux qui répond. Et c'est nous qui aurons le plaisir de réaliser votre projet.</p>
+      <h2 class="rv">Un atelier d'artisan, <em>pas une usine.</em></h2>
+      <p class="lead rv d1" style="margin-top:18px">Quand vous appelez chez Eucalyptus, c'est Sébastien qui répond. Nous choisissons nos projets pour donner à chacun le temps qu'il mérite.</p>
       <ul class="time">
-        <li class="rv"><b>2005</b><span>Sébastien Labbé obtient son diplôme de l'École du Meuble et commence par la création de meubles sur mesure.</span></li>
-        <li class="rv d1"><b>2015</b><span>Il fonde Eucalyptus Ébénisterie.</span></li>
-        <li class="rv d2"><b>2017</b><span>Sa sœur Élisabeth se joint à lui.</span></li>
+        <li class="rv"><b>2005</b><span>Sébastien Labbé obtient son diplôme de l'École du Meuble.</span></li>
+        <li class="rv d1"><b>2007</b><span>Il se lance en affaires. Les premières années, on installe des cuisines.</span></li>
+        <li class="rv d2"><b>2015</b><span>L'entreprise devient Eucalyptus Ébénisterie inc.</span></li>
+        <li class="rv d2"><b>2017</b><span>L'atelier commence à fabriquer ses propres armoires.</span></li>
+        <li class="rv d3"><b>2026</b><span>De nouvelles machines s'ajoutent au centre d'usinage numérique de l'atelier.</span></li>
       </ul>
       <blockquote class="rv">« La perfection n'est pas une mince affaire, mais elle est composée de petites choses. »<cite>Michel-Ange, la citation qui nous suit depuis nos débuts</cite></blockquote>
     </div>
@@ -746,7 +778,7 @@ footer .todo{max-width:46ch}
   <div class="wrap">
     <div class="head">
       <h2 class="rv">Parlez-nous de <em>votre projet.</em></h2>
-      <p class="lead rv d1">Trois étapes, moins de deux minutes. Sébastien ou Élisabeth vous rappelle pour en discuter.</p>
+      <p class="lead rv d1">Trois étapes, moins de deux minutes. Sébastien vous rappelle pour en discuter.</p>
       <ul class="gar rv d2"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sans engagement</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Aucun intermédiaire</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Vos coordonnées restent chez nous</li></ul>
     </div>
     <div class="wiz rv">
@@ -759,8 +791,9 @@ footer .todo{max-width:46ch}
           <li id="l-type"><span>Type</span><b>à préciser</b></li>
           <li id="l-quand"><span>Échéancier</span><b>à préciser</b></li>
           <li id="l-essence"><span>Essence</span><b>à discuter</b></li>
+          <li id="l-budget"><span>Budget</span><b>à discuter</b></li>
         </ul>
-        <p class="rappel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Sébastien ou Élisabeth vous rappelle. Sans engagement.</p>
+        <p class="rappel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Sébastien vous rappelle. Sans engagement.</p>
       </aside>
       <div class="panel">
         <ol class="pas" id="pas">
@@ -779,17 +812,19 @@ footer .todo{max-width:46ch}
               <button type="button" class="ch" data-v="Meuble sur mesure" data-img="img/s-meuble.jpg" aria-pressed="false"><img src="img/s-meuble.jpg" alt="" loading="lazy"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="t"><b>Meuble</b><small>Une pièce faite pour vous</small></span></button>
               <button type="button" class="ch" data-v="Salle de bain" data-img="img/s-bain.jpg" aria-pressed="false"><img src="img/s-bain.jpg" alt="" loading="lazy"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="t"><b>Salle de bain</b><small>Armoires sur mesure</small></span></button>
             </div>
+            <p class="hors">Installation seulement, ou un projet qui n'est pas dans la liste? <a href="tel:+14505011332">Appelez-nous au 450 501-1332</a>, ce sera plus simple.</p>
             <p class="err" data-err="1" role="alert"></p>
           </div>
           <div class="step" data-step="2">
             <h3>Quelques précisions</h3><p>Un toucher par question, pour que l'atelier arrive préparé.</p>
             <div class="grp"><span>C'est pour</span><div class="choix deux" data-k="secteur">
-              <button type="button" class="ch" data-v="Résidentiel" aria-pressed="false"><img src="img/k5.jpg" alt="" loading="lazy"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="t"><b>Ma maison</b><small>Résidentiel</small></span></button>
-              <button type="button" class="ch" data-v="Commercial" aria-pressed="false"><img src="img/k9.jpg" alt="" loading="lazy"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="t"><b>Mon commerce</b><small>Commercial</small></span></button>
+              <button type="button" class="ch" data-v="Résidentiel" aria-pressed="false"><img src="img/k5.jpg" alt="" loading="lazy"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="t"><b>Ma maison</b><small>Résidentiel haut de gamme</small></span></button>
+              <button type="button" class="ch" data-v="Commercial" aria-pressed="false"><img src="img/k9.jpg" alt="" loading="lazy"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="t"><b>Mon commerce</b><small>Commercial ou institutionnel</small></span></button>
             </div></div>
             <div class="grp"><span>Type de projet</span><div class="pills" data-k="type">
               <button type="button" class="pill" data-v="Construction neuve" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M12 14v4M10 16h4"/></svg>Construction neuve</button>
               <button type="button" class="pill" data-v="Rénovation" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4l7 7-3 3-7-7z"/><path d="M11.5 9.5L4 17v3h3l7.5-7.5"/></svg>Rénovation</button>
+              <button type="button" class="pill" data-v="Projet spécial" aria-pressed="false">Projet spécial</button>
               <button type="button" class="pill" data-v="Je ne sais pas encore" aria-pressed="false">Je ne sais pas encore</button>
             </div></div>
             <div class="grp"><span>Pour quand?</span><div class="pills" data-k="quand">
@@ -798,10 +833,13 @@ footer .todo{max-width:46ch}
             <div class="grp"><span>Essence souhaitée <em>(facultatif)</em></span><div class="pills" data-k="essence">
               <button type="button" class="pill" data-v="Érable" aria-pressed="false"><i class="sw" style="background:linear-gradient(135deg,#e8d2a8,#d4b37c)"></i>Érable</button><button type="button" class="pill" data-v="Chêne" aria-pressed="false"><i class="sw" style="background:linear-gradient(135deg,#c9a368,#a67c43)"></i>Chêne</button><button type="button" class="pill" data-v="Cerisier" aria-pressed="false"><i class="sw" style="background:linear-gradient(135deg,#b0663c,#8a4326)"></i>Cerisier</button><button type="button" class="pill" data-v="Merisier" aria-pressed="false"><i class="sw" style="background:linear-gradient(135deg,#d9b98a,#b98c58)"></i>Merisier</button><button type="button" class="pill" data-v="Bambou" aria-pressed="false"><i class="sw" style="background:linear-gradient(135deg,#dcc98f,#bfa55e)"></i>Bambou</button><button type="button" class="pill" data-v="À discuter" aria-pressed="false">À discuter</button>
             </div></div>
+            <div class="grp"><span>Budget envisagé <em>(facultatif)</em></span><div class="pills" data-k="budget">
+              <button type="button" class="pill" data-v="Moins de 10 000 $" aria-pressed="false">Moins de 10 000 $</button><button type="button" class="pill" data-v="10 000 à 20 000 $" aria-pressed="false">10 000 à 20 000 $</button><button type="button" class="pill" data-v="20 000 à 30 000 $" aria-pressed="false">20 000 à 30 000 $</button><button type="button" class="pill" data-v="30 000 à 50 000 $" aria-pressed="false">30 000 à 50 000 $</button><button type="button" class="pill" data-v="Plus de 50 000 $" aria-pressed="false">Plus de 50 000 $</button><button type="button" class="pill" data-v="À discuter" aria-pressed="false">À discuter</button>
+            </div></div>
             <p class="err" data-err="2" role="alert"></p>
           </div>
           <div class="step" data-step="3">
-            <h3>À quel numéro on vous rappelle?</h3><p>L'un de nous deux vous appelle pour parler de votre projet. Vos coordonnées servent seulement à ça.</p>
+            <h3>À quel numéro on vous rappelle?</h3><p>C'est Sébastien qui vous appelle pour parler de votre projet. Vos coordonnées servent seulement à ça.</p>
             <div class="fields">
               <label class="fl"><input name="nom" autocomplete="name" placeholder=" " required><span>Nom</span><svg class="vu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></label>
               <label class="fl"><input name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder=" " required><span>Téléphone</span><svg class="vu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></label>
@@ -822,7 +860,7 @@ footer .todo{max-width:46ch}
               <svg class="coche" viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="41"/><path d="M28 47l12 12 24-26"/></svg>
               <h3>Merci, <span id="prenom"></span>votre demande est prête.</h3>
               <ul class="ticket" id="ticket"></ul>
-              <p>Démonstration : rien n'a été envoyé. La demande vient d'arriver dans le <a href="demandes.html" style="color:var(--acc)">tableau de bord de l'atelier</a>, là où Sébastien et Élisabeth la verront.</p>
+              <p>Démonstration : rien n'a été envoyé. La demande vient d'arriver dans le <a href="demandes.html" style="color:var(--acc)">tableau de bord de l'atelier</a>, là où Sébastien la verra.</p>
               <div class="suite"><a class="btn sm" href="#realisations">Revoir les réalisations</a><button type="button" class="btn ghost sm" id="refaire">Faire une autre demande</button></div>
             </div>
           </div>
@@ -837,30 +875,25 @@ footer .todo{max-width:46ch}
   </div>
 </section>
 
-<!-- ================= CONTACT ET CARTE ================= -->
-<section class="cont" id="contact">
-  <div class="wrap"><div class="grid">
-    <div>
-      <h2 class="rv">Passez à l'atelier, <em>boulevard Casavant Est.</em></h2>
-      <dl class="coord rv d1">
-        <div><dt>Adresse</dt><dd>805, boul. Casavant Est<br>Saint-Hyacinthe (Québec) J2S 7N6</dd></div>
-        <div><dt>Téléphone</dt><dd><a href="tel:+14505011332">450 501-1332</a></dd></div>
-        <div><dt>Heures</dt><dd>Lundi au samedi, 8 h à 18 h<small>Selon la fiche publique de l'entreprise, à confirmer.</small></dd></div>
-      </dl>
-      <div class="cta rv d2" style="justify-content:flex-start;opacity:1;animation:none">
-        <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=805+boulevard+Casavant+Est,+Saint-Hyacinthe,+QC" target="_blank" rel="noopener">Obtenir l'itinéraire</a>
-        <a class="btn ghost" href="tel:+14505011332">Appeler l'atelier</a>
-      </div>
+<!-- ================= CONTACT (sans adresse ni carte : pas de salle de montre, demande de Sébastien) ================= -->
+<section class="cont simple" id="contact">
+  <div class="wrap">
+    <h2 class="rv">Une question? <em>Appelez Sébastien.</em></h2>
+    <p class="lead rv d1">L'atelier sert à fabriquer : nous n'avons pas de salle de montre. Appelez-nous ou décrivez votre projet, et c'est nous qui passons vous voir.</p>
+    <a class="gtel rv d1" href="tel:+14505011332">450 501-1332</a>
+    <div class="cta rv d2" style="opacity:1;animation:none">
+      <a class="btn" href="#soumission">Demander une soumission <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn ghost" href="tel:+14505011332">Appeler l'atelier</a>
     </div>
-    <div id="carte" class="rv" role="img" aria-label="Carte : 805, boulevard Casavant Est, Saint-Hyacinthe"></div>
-  </div></div>
+    <p class="zone rv d2">Atelier à Saint-Hyacinthe · Licence RBQ 5706-8926-01</p>
+  </div>
 </section>
 </main>
 
 <footer><div class="wrap">
   <div><a class="mark" href="#haut"><b>Eucal<i>y</i>ptus</b><span>Ébénisterie</span></a><p style="margin-top:14px">Cuisines et armoires sur mesure<br>Saint-Hyacinthe, Québec<br>Licence RBQ 5706-8926-01</p></div>
   <div><p><a href="#cuisines">Cuisines</a><br><a href="#services">Services</a><br><a href="#realisations">Réalisations</a><br><a href="#soumission">Demander une soumission</a><br><a href="confidentialite.html">Politique de confidentialité</a></p></div>
-  <div class="todo"><p><b style="color:var(--ink)">Aperçu privé, à compléter avec le client :</b> logo officiel (mot-symbole provisoire ici), photos de projets récents, coordonnées à afficher, numéro RBQ et heures à confirmer. Vidéos et photos d'ambiance : Pexels et Mixkit.</p></div>
+  <div class="todo"><p><b style="color:var(--ink)">Aperçu privé, à compléter avec le client :</b> logo officiel (mot-symbole provisoire ici), photos de projets récents, textes des deux volets à valider avec Sébastien. Vidéos et photos d'ambiance : Pexels et Mixkit.</p></div>
 </div></footer>
 
 <div class="dock" id="dock">
@@ -876,7 +909,6 @@ footer .todo{max-width:46ch}
   <button class="btn sm" type="button" id="lbgo">Je veux une cuisine comme celle-là</button>
 </div>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
 <script>
 (function(){
 const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
@@ -951,7 +983,7 @@ if('IntersectionObserver' in window){const et=$('#etapes'); new IntersectionObse
     const top0=main.getBoundingClientRect().top, sec0=main.querySelector('section');
     const y0=sec0.getBoundingClientRect().bottom-top0-6, XR=W-voie, XL=voie, demi=mobile?70:120;
     // un seul fil, comme chez Carl : il part à droite et change de côté au raccord de certaines sections
-    const crois=['#pourquoi','#secteurs','.band','#atelier','#contact'].map(q=>$(q)).filter(Boolean).map(e=>e.getBoundingClientRect().top-top0);
+    const crois=['#cuisines','#services','.band','#atelier','#contact'].map(q=>$(q)).filter(Boolean).map(e=>e.getBoundingClientRect().top-top0).sort((a,b)=>a-b);
     const K=[[XR,y0]]; let x=XR, y=y0;
     crois.forEach(c=>{ if(c-demi<y+260||c+demi>H-260) return; K.push([x,c-demi]); x=(x===XR?XL:XR); K.push([x,c+demi]); y=c+demi; });
     K.push([x,H+40]);
@@ -1001,7 +1033,7 @@ if('IntersectionObserver' in window){const et=$('#etapes'); new IntersectionObse
 const st={projet:'',secteur:'',type:'',quand:'',essence:'',joindre:''}; let step=1, maxStep=1;
 const steps=$$('.step'), pas=$$('#pas li'), next=$('#next'), prev=$('#prev'), form=$('#form'), fim=$('#f-im');
 const arrow=next.querySelector('svg').outerHTML;
-const VIDE={secteur:'à préciser',type:'à préciser',quand:'à préciser',essence:'à discuter'};
+const VIDE={secteur:'à préciser',type:'à préciser',quand:'à préciser',essence:'à discuter',budget:'à discuter'};
 function ligne(k,v){const li=$('#l-'+k); if(!li)return; li.classList.remove('ok'); void li.offsetWidth; li.classList.toggle('ok',!!v); $('b',li).textContent=v||VIDE[k]}
 function visuel(src){const cur=$('img.on',fim); if(cur&&cur.getAttribute('src')===src)return; const im=new Image(); im.alt=''; im.src=src; fim.appendChild(im);
   requestAnimationFrame(()=>requestAnimationFrame(()=>{im.classList.add('on'); if(cur){cur.classList.remove('on'); setTimeout(()=>cur.remove(),1000)}}))}
@@ -1020,7 +1052,7 @@ function show(n,back){const rev=back||n<step; step=n; maxStep=n===4?4:Math.max(m
 function err(n,t){$('[data-err="'+n+'"]').textContent=t}
 $$('#projets .ch').forEach(b=>b.addEventListener('click',()=>{setProjet(b.dataset.v);setTimeout(()=>{if(step===1)show(2)},420)}));
 $$('[data-k]').forEach(g=>$$('[data-v]',g).forEach(b=>b.addEventListener('click',()=>{
-  const k=g.dataset.k, facult=(k==='essence'); setK(k,(facult&&b.getAttribute('aria-pressed')==='true')?'':b.dataset.v); $$('.err').forEach(e=>e.textContent='')})));
+  const k=g.dataset.k, facult=(k==='essence'||k==='budget'); setK(k,(facult&&b.getAttribute('aria-pressed')==='true')?'':b.dataset.v); $$('.err').forEach(e=>e.textContent='')})));
 $$('#pas button').forEach(b=>b.addEventListener('click',()=>{const n=+b.dataset.to; if(step!==4&&n<step)show(n,true)}));
 /* champs : format du téléphone, coches de validation, Entrée = suite */
 const okMail=v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v);
@@ -1037,11 +1069,11 @@ function envoyer(){
   if(mbad){form.courriel.focus();return err(3,'Vérifiez votre adresse courriel.')}
   if(!st.joindre) return err(3,'Dites-nous quand vous appeler.');
   $('#prenom').textContent=nom.split(/\s+/)[0]+', ';
-  const L=[['Projet',st.projet],['Secteur',st.secteur],['Type',st.type],['Échéancier',st.quand],['Essence',st.essence],['Téléphone',form.tel.value],['On vous appelle',st.joindre]].filter(x=>x[1]);
+  const L=[['Projet',st.projet],['Secteur',st.secteur],['Type',st.type],['Échéancier',st.quand],['Essence',st.essence],['Budget',st.budget],['Téléphone',form.tel.value],['On vous appelle',st.joindre]].filter(x=>x[1]);
   const t=$('#ticket'); t.innerHTML=''; L.forEach((x,i)=>{const li=document.createElement('li'); li.style.animationDelay=(.9+i*.09)+'s';
     const a=document.createElement('span'), b=document.createElement('b'); a.textContent=x[0]; b.textContent=x[1]; li.append(a,b); t.appendChild(li)});
   /* DÉMO : la demande est gardée dans ce navigateur et apparaît dans demandes.html (tableau de bord de démonstration). */
-  try{ const K='euc_demandes', D=JSON.parse(localStorage.getItem(K)||'[]'); D.push({id:'d'+Date.now().toString(36),cree:Date.now(),statut:'nouvelle',exemple:false,notes:'',nom:nom,tel:form.tel.value.trim(),courriel:mail,ville:form.ville.value.trim(),msg:form.msg.value.trim(),projet:st.projet,secteur:st.secteur,type:st.type,quand:st.quand,essence:st.essence,rappel:st.joindre}); localStorage.setItem(K,JSON.stringify(D)) }catch(e){}
+  try{ const K='euc_demandes', D=JSON.parse(localStorage.getItem(K)||'[]'); D.push({id:'d'+Date.now().toString(36),cree:Date.now(),statut:'nouvelle',exemple:false,notes:'',nom:nom,tel:form.tel.value.trim(),courriel:mail,ville:form.ville.value.trim(),msg:form.msg.value.trim(),projet:st.projet,secteur:st.secteur,type:st.type,quand:st.quand,essence:st.essence,budget:st.budget,rappel:st.joindre}); localStorage.setItem(K,JSON.stringify(D)) }catch(e){}
   show(4);
   /* DÉMO : aucun envoi. À brancher sur la vraie destination du client à la mise en ligne. */
 }
@@ -1080,13 +1112,6 @@ const cache={haut:true,soum:false}; const majDock=()=>dock.classList.toggle('off
 if('IntersectionObserver' in window){ new IntersectionObserver(es=>es.forEach(e=>{cache.soum=e.isIntersecting;majDock()}),{threshold:.12}).observe($('#soumission'));
   new IntersectionObserver(es=>es.forEach(e=>{cache.haut=e.isIntersecting;majDock()}),{threshold:0}).observe($('.hero .cta')); } else {cache.haut=false;majDock()}
 
-/* --- carte --- */
-addEventListener('load',()=>{ if(!window.L) { $('#carte').innerHTML='<p style="padding:24px">805, boul. Casavant Est, Saint-Hyacinthe</p>'; return }
-  const pos=[45.6424388,-72.9570738];
-  const m=L.map('carte',{scrollWheelZoom:false,dragging:!('ontouchstart' in window),tap:false}).setView(pos,14);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(m);
-  L.marker(pos,{icon:L.divIcon({className:'',html:'<div class="pin"></div>',iconSize:[22,22],iconAnchor:[11,22]})}).addTo(m).bindPopup('<b>Eucalyptus Ébénisterie</b><br>805, boul. Casavant Est');
-});
 })();
 </script>
 </body>
