@@ -434,6 +434,14 @@ blockquote cite{display:block;font:400 .9rem var(--fb);color:var(--mut);margin-t
 .ticket li:last-child{border:0}.ticket li span{color:var(--mut)}.ticket li b{text-align:right}
 .suite{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
 
+/* ---------- Essences cliquables (11 déc.) ---------- */
+.ess p small{display:block;font-size:.82rem;opacity:.8;margin-top:2px}
+.ess li button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;border-bottom:2px solid transparent;padding:2px 0;cursor:pointer;transition:color .25s,border-color .25s}
+.ess li button:hover{color:var(--ink)}
+.ess li button[aria-pressed="true"]{color:var(--acc);border-color:var(--acc)}
+.ess li button:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+.ess .ess-d{flex:1 0 100%;color:#d9cfbc;font-size:1.05rem;line-height:1.6;max-width:68ch;min-height:5em;margin-top:6px}
+@media (max-width:760px){.ess .ess-d{min-height:8.2em}}
 /* ---------- Volets détaillés, appel direct, contact sans carte (11 déc.) ---------- */
 .vol{display:flex;flex-direction:column;min-width:0}
 .vol .tile{width:100%}
@@ -639,8 +647,9 @@ footer .todo{max-width:46ch}
       </div>
     </div>
     <div class="ess rv">
-      <p>Les essences que nous travaillons</p>
-      <ul><li>Érable</li><li>Chêne</li><li>Cerisier</li><li>Merisier</li><li>Bambou</li><li>Bois exotiques</li></ul>
+      <p>Les essences que nous travaillons <small>Touchez-en une pour savoir pourquoi.</small></p>
+      <ul id="ess"><li><button type="button" aria-pressed="false" data-t="Dur, au grain fin et régulier. Il prend très bien la teinture comme la peinture : un choix sûr pour des armoires qui servent tous les jours.">Érable</button></li><li><button type="button" aria-pressed="false" data-t="Un grain marqué qu'on reconnaît tout de suite, et une résistance qui a fait ses preuves. Pour une cuisine qui a du caractère.">Chêne</button></li><li><button type="button" aria-pressed="false" data-t="Une teinte chaude qui s'enrichit avec les années. Un bois qu'on choisit pour le voir vieillir en beauté.">Cerisier</button></li><li><button type="button" aria-pressed="true" data-t="Notre base pour le haut de gamme : des caissons en contreplaqué de merisier russe, solides et stables, là où la mélamine finit par s'abîmer.">Merisier</button></li><li><button type="button" aria-pressed="false" data-t="Des fibres denses et une allure contemporaine, pour un projet qui sort du lot.">Bambou</button></li><li><button type="button" aria-pressed="false" data-t="Vous tenez à un bois d'ici? Dites-le-nous : on choisit l'essence avec vous, selon ce qui est disponible.">Bois du Québec</button></li><li><button type="button" aria-pressed="false" data-t="Pour les pièces uniques et les demandes spéciales. On trouve l'essence, puis on la travaille à l'atelier.">Bois exotiques</button></li></ul>
+      <p class="ess-d" id="essd" aria-live="polite">Notre base pour le haut de gamme : des caissons en contreplaqué de merisier russe, solides et stables, là où la mélamine finit par s'abîmer.</p>
     </div>
   </div>
 </section>
@@ -1105,6 +1114,9 @@ $('#lbgo').addEventListener('click',()=>{lbClose();go('Cuisine','')});
 addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lbClose();if(e.key==='ArrowLeft')lbShow(li-1);if(e.key==='ArrowRight')lbShow(li+1)});
 let tx=null;lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
 lb.addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>45)lbShow(li+(dx<0?1:-1))},{passive:true});
+
+/* --- essences : explication au toucher --- */
+$$('#ess button').forEach(b=>b.addEventListener('click',()=>{$$('#ess button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#essd').textContent=b.dataset.t}));
 
 /* --- barre mobile : se retire pendant la soumission --- */
 const dock=$('#dock');
